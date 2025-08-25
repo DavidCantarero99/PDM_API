@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Perfil - Parcial PDM</title>
+		<link rel="icon" type="image/x-icon" href="https://img.icons8.com/liquid-glass/50/connection-to-account.png" />
+		<!--Tailwind CSS-->
+		<script src="https://cdn.tailwindcss.com"></script>
+		<!--Fuente Poppins-->
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+		<!--Css personalizado-->
+		<link rel="stylesheet" href="../CSS/style.css"/>
+	</head>
+	<body>
+		<main class="flex">
+			<!-- Aside/Menu -->
+		<div
+        class="flex h-screen w-16 flex-col justify-between"
+      >
+        <div>
+          <div class="">
+            <div class="px-2">
+              <div class="py-4">
+                <a
+                  href="../index.html"
+                  class="t group relative flex justify-center rounded-sm px-2 py-1.5 text-blue-700"
+                >
+                  <img src="https://img.icons8.com/liquid-glass/50/home.png" alt="Settings Icon" />
+
+                  <span
+                    class="invisible absolute start-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-900 px-2 py-1.5 text-xs font-medium text-white group-hover:visible"
+                  >
+                    Inicio
+                  </span>
+                </a>
+              </div>
+
+              <ul class="space-y-1 border-t border-gray-100 pt-4">
+                <li>
+                  <a
+                    href="video.html"
+                    class="group relative flex justify-center rounded-sm px-2 py-1.5 text-gray-500"
+                  >
+                    <img src="https://img.icons8.com/liquid-glass/50/circled-play.png" alt="Video Icon" />
+
+                    <span
+                      class="invisible absolute start-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-900 px-2 py-1.5 text-xs font-medium text-white group-hover:visible"
+                    >
+                      Video
+                    </span>
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="Perfil.html"
+                    class="group relative flex justify-center rounded-sm px-2 py-1.5 text-gray-500"
+                  >
+                    <img src="https://img.icons8.com/liquid-glass/50/user-male-circle.png" alt="User Icon" />
+
+                    <span
+                      class="invisible absolute start-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-900 px-2 py-1.5 text-xs font-medium text-white group-hover:visible"
+                    >
+                      Perfil
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="sticky inset-x-0 bottom-0 border-t border-gray-100 p-2">
+          <a
+            href="#"
+            class="group relative flex w-full justify-center rounded-lg px-2 py-1.5 text-sm text-gray-500"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-5 opacity-75"
+              fill="none"
+              viewBox="0 0 </div>24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"
+              />
+            </svg>
+
+            <span
+              class="invisible absolute start-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-900 px-2 py-1.5 text-xs font-medium text-white group-hover:visible"
+            >
+              Logout
+            </span>
+          </a>
+        </div>
+      </div>
+			<!-- Contenido principal -->
+      <div class="flex-1 flex items-center justify-center bg-[var(--bg-300)]">
+        <div class="max-w-xl w-full bg-[var(--bg-100)] rounded-lg shadow-md p-8 mt-10 border border-[var(--bg-200)]">
+          <div class="flex flex-col items-center">
+            <img src="https://img.icons8.com/color/96/user-male-circle--v1.png" alt="Foto de perfil" class="w-28 h-28 rounded-full shadow mb-4 border-4 border-[var(--primary-100)]">
+            <h1 class="text-2xl font-bold mb-1 text-[var(--primary-100)]">David Alexander Pérez</h1>
+            <p class="text-[var(--text-100)] mb-4">Estudiante de técnico en sistemas de computación - UFG</p>
+            <div class="w-full mb-4">
+              <h2 class="text-lg font-semibold text-[var(--primary-100)] mb-2">Datos personales</h2>
+              <ul class="text-[var(--text-100)] space-y-1">
+                <li><strong>Email:</strong> ia.alexperez@ufg.edu.sv</li>
+                <li><strong>Ciudad:</strong> San Salvador</li>
+                <li><strong>Universidad:</strong> Francisco Gavidia</li>
+                <li><strong>Carnet:</strong> CP101020</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+		</main>
+		<footer></footer>
+	</body>
+</html>
